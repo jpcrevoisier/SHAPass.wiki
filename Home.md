@@ -37,6 +37,6 @@ Vous trouverez dans cette interface de quoi renseigner les valeurs par défaut p
 
 En cliquant sur l’icône SHAPass vous allez pouvoir renseigner les informations spécifiques au site sur lequel vous naviguez. Le simple fait de renseigner un champs et de la quitter ( pour aller sur un autre champs ) va générer votre mot de passe unique et le copier dans le presse-papier.
 
-![popup](https://imgur.com/8UQc3Ss)
+![popup](https://i.imgur.com/8UQc3Ss.png)
 
 PS: soyez indulgent, c'est ma première extension ... :s
