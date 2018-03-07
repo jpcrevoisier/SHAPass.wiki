@@ -16,7 +16,7 @@ Elle a été testée et semble fonctionner sous :
 
 **/!\ Cette extension doit être considérée comme alpha ( voir sous-sous-alpha ) /!\\**
 
-Si vous voulez utiliser directement les extensions empaquetées : [Extensions](https://github.com/jpcrevoisier/SHAPass/wiki/Extensions-Firefox---Chrome---Chromium---Vivaldi---Opera)
+Si vous voulez utiliser directement les extensions empaquetées : [Extensions](https://github.com/jpcrevoisier/SHAPass/wiki/Extensions)
 
 Rendez vous sur le [Wiki](https://github.com/jpcrevoisier/SHAPass/wiki) pour plus d'informations sur la [configuration par défaut](https://github.com/jpcrevoisier/SHAPass/wiki/Configuration-par-d%C3%A9faut) ou l'[utilisation](https://github.com/jpcrevoisier/SHAPass/wiki/Utilisation).
 
