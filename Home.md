@@ -16,9 +16,7 @@ Elle a été testée et semble fonctionner sous :
 
 **/!\ Cette extension doit être considérée comme alpha ( voir sous-sous-alpha ) /!\\**
 
-Si vous voulez utiliser directement l'extension empaquetée :
-- [Extension Firefox shapass-0.0.1-an+fx.xpi](https://github.com/jpcrevoisier/SHAPass/raw/master/Extensions/shapass-0.0.1-an%2Bfx.xpi)
-- [Extension Chrome / Chromium / Vivaldi SHAPass-0.0.1.crx](https://github.com/jpcrevoisier/SHAPass/raw/master/Extensions/SHAPass-0.0.1.crx)
+Si vous voulez utiliser directement les extensions empaquetées : [Extensions](https://github.com/jpcrevoisier/SHAPass/wiki/Extensions-Firefox---Chrome---Chromium---Vivaldi---Opera)
 
 Rendez vous sur le [Wiki](https://github.com/jpcrevoisier/SHAPass/wiki) pour plus d'informations sur la [configuration par défaut](https://github.com/jpcrevoisier/SHAPass/wiki/Configuration-par-d%C3%A9faut) ou l'[utilisation](https://github.com/jpcrevoisier/SHAPass/wiki/Utilisation).
 
