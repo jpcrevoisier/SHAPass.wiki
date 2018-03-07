@@ -20,12 +20,8 @@ Si vous voulez utiliser directement l'extension empaquetée :
 - [Extension Firefox shapass-0.0.1-an+fx.xpi](https://github.com/jpcrevoisier/SHAPass/raw/master/Extensions/shapass-0.0.1-an%2Bfx.xpi)
 - [Extension Chrome / Chromium / Vivaldi SHAPass-0.0.1.crx](https://github.com/jpcrevoisier/SHAPass/raw/master/Extensions/SHAPass-0.0.1.crx)
 
-
+Rendez vous sur le [Wiki](https://github.com/jpcrevoisier/SHAPass/wiki) pour plus d'informations sur la configuration ou l'utilisation.
 [Configuration par défaut](https://github.com/jpcrevoisier/SHAPass/wiki/Configuration-par-d%C3%A9faut)
-## Utilisation
-
-En cliquant sur l’icône SHAPass vous allez pouvoir renseigner les informations spécifiques au site sur lequel vous naviguez. Le simple fait de renseigner un champs et de la quitter ( pour aller sur un autre champs ) va générer votre mot de passe unique et le copier dans le presse-papier.
-
-![popup](https://i.imgur.com/8UQc3Ss.png)
+[Utilisation](https://github.com/jpcrevoisier/SHAPass/wiki/Utilisation)
 
 PS: soyez indulgent, c'est ma première extension ... :s
